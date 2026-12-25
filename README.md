@@ -36,7 +36,8 @@ Add the following parameters to application configuration section.
 
 ## Run
 
-The launchers expect a Forms configuration named `hr-app` on port 9001.
+The launchers expect a Forms configuration named `hr-app`. Those in the table use HTTP on port 9001; `win\run.bat <hostname>` uses
+FSAL over HTTPS on the default port.
 
 | Platform | FSAL | Java Web Start (JDK 8) |
 |---|---|---|
